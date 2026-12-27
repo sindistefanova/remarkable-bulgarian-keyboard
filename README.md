@@ -13,6 +13,8 @@ Tested on: reMarkable Paper Pro, OS 3.28.0.172, with a Bluetooth keyboard. Not t
 
 **On OS 3.29 or newer?** Don't use these. Use rmpp-lang with its Bulgarian package instead (see "Newer OS versions" at the end).
 
+> **Use at your own risk.** Modifying your tablet can cause problems, and you are responsible for your device. This is an unofficial community project, not affiliated with or supported by reMarkable AS, and it comes with no warranty (see [LICENSE](LICENSE)).
+
 ---
 
 ## Part 1: One-time preparation
