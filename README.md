@@ -7,6 +7,13 @@ Two small add-ons that let you type Bulgarian on a reMarkable Paper Pro running 
 | `bulgarian-keyboard-phonetic.rcc` | Bulgarian on-screen keyboard (traditional phonetic, ЯВЕРТЪ) | `/home/root/xovi/exthome/qt-resource-rebuilder/` |
 | `bg-keys.so` (version 0.1.4) | Bulgarian typing on a Bluetooth keyboard | `/home/root/xovi/extensions.d/` |
 
+<p>
+  <img src="images/bluetooth-keyboard.jpg" alt="Typing Bulgarian on a reMarkable Paper Pro with a Bluetooth keyboard" width="45%">
+  <img src="images/onscreen-keyboard.jpg" alt="The Bulgarian on-screen keyboard on a reMarkable Paper Pro" width="45%">
+</p>
+
+*Left: typing with a Bluetooth keyboard. Right: the Bulgarian on-screen keyboard.*
+
 Tested on: reMarkable Paper Pro, OS 3.28.0.172, with a Bluetooth keyboard. Not tested with the Type Folio or other OS versions. Reports are welcome in [Issues](../../issues).
 
 **Download:** both files are in the [`downloads`](downloads) folder. Open a file there and click the download button (↓ "Download raw file").
