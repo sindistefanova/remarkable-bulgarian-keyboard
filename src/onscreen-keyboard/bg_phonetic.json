@@ -1,0 +1,498 @@
+{
+  "inherits": "en_US",
+  "alphabetic": [
+    [
+      {
+        "default": [
+          "я"
+        ],
+        "shifted": [
+          "Я"
+        ]
+      },
+      {
+        "default": [
+          "в"
+        ],
+        "shifted": [
+          "В"
+        ]
+      },
+      {
+        "default": [
+          "е"
+        ],
+        "shifted": [
+          "Е"
+        ]
+      },
+      {
+        "default": [
+          "р"
+        ],
+        "shifted": [
+          "Р"
+        ]
+      },
+      {
+        "default": [
+          "т"
+        ],
+        "shifted": [
+          "Т"
+        ]
+      },
+      {
+        "default": [
+          "ъ"
+        ],
+        "shifted": [
+          "Ъ"
+        ]
+      },
+      {
+        "default": [
+          "у"
+        ],
+        "shifted": [
+          "У"
+        ]
+      },
+      {
+        "default": [
+          "и",
+          "ѝ"
+        ],
+        "shifted": [
+          "И",
+          "Ѝ"
+        ]
+      },
+      {
+        "default": [
+          "о"
+        ],
+        "shifted": [
+          "О"
+        ]
+      },
+      {
+        "default": [
+          "п"
+        ],
+        "shifted": [
+          "П"
+        ]
+      },
+      {
+        "default": [
+          "ш"
+        ],
+        "shifted": [
+          "Ш"
+        ]
+      }
+    ],
+    [
+      {
+        "default": [
+          "а"
+        ],
+        "shifted": [
+          "А"
+        ]
+      },
+      {
+        "default": [
+          "с"
+        ],
+        "shifted": [
+          "С"
+        ]
+      },
+      {
+        "default": [
+          "д"
+        ],
+        "shifted": [
+          "Д"
+        ]
+      },
+      {
+        "default": [
+          "ф"
+        ],
+        "shifted": [
+          "Ф"
+        ]
+      },
+      {
+        "default": [
+          "г"
+        ],
+        "shifted": [
+          "Г"
+        ]
+      },
+      {
+        "default": [
+          "х"
+        ],
+        "shifted": [
+          "Х"
+        ]
+      },
+      {
+        "default": [
+          "й"
+        ],
+        "shifted": [
+          "Й"
+        ]
+      },
+      {
+        "default": [
+          "к"
+        ],
+        "shifted": [
+          "К"
+        ]
+      },
+      {
+        "default": [
+          "л"
+        ],
+        "shifted": [
+          "Л"
+        ]
+      },
+      {
+        "default": [
+          "щ"
+        ],
+        "shifted": [
+          "Щ"
+        ]
+      },
+      {
+        "default": [
+          "ч"
+        ],
+        "shifted": [
+          "Ч"
+        ]
+      }
+    ],
+    [
+      {
+        "special": "shift"
+      },
+      {
+        "default": [
+          "з"
+        ],
+        "shifted": [
+          "З"
+        ]
+      },
+      {
+        "default": [
+          "ь"
+        ],
+        "shifted": [
+          "Ь"
+        ]
+      },
+      {
+        "default": [
+          "ц"
+        ],
+        "shifted": [
+          "Ц"
+        ]
+      },
+      {
+        "default": [
+          "ж"
+        ],
+        "shifted": [
+          "Ж"
+        ]
+      },
+      {
+        "default": [
+          "б"
+        ],
+        "shifted": [
+          "Б"
+        ]
+      },
+      {
+        "default": [
+          "н"
+        ],
+        "shifted": [
+          "Н"
+        ]
+      },
+      {
+        "default": [
+          "м"
+        ],
+        "shifted": [
+          "М"
+        ]
+      },
+      {
+        "default": [
+          "ю"
+        ],
+        "shifted": [
+          "Ю"
+        ]
+      },
+      {
+        "special": "backspace",
+        "width": 1
+      }
+    ]
+  ],
+  "symbolic": [
+    [
+      {
+        "default": [
+          "1"
+        ],
+        "shifted": [
+          "["
+        ]
+      },
+      {
+        "default": [
+          "2"
+        ],
+        "shifted": [
+          "]"
+        ]
+      },
+      {
+        "default": [
+          "3"
+        ],
+        "shifted": [
+          "{"
+        ]
+      },
+      {
+        "default": [
+          "4"
+        ],
+        "shifted": [
+          "}"
+        ]
+      },
+      {
+        "default": [
+          "5"
+        ],
+        "shifted": [
+          "#",
+          "№"
+        ]
+      },
+      {
+        "default": [
+          "6"
+        ],
+        "shifted": [
+          "%"
+        ]
+      },
+      {
+        "default": [
+          "7"
+        ],
+        "shifted": [
+          "^"
+        ]
+      },
+      {
+        "default": [
+          "8"
+        ],
+        "shifted": [
+          "*"
+        ]
+      },
+      {
+        "default": [
+          "9"
+        ],
+        "shifted": [
+          "+"
+        ]
+      },
+      {
+        "default": [
+          "0"
+        ],
+        "shifted": [
+          "="
+        ]
+      }
+    ],
+    [
+      {
+        "default": [
+          "-",
+          "–",
+          "—"
+        ],
+        "shifted": [
+          "_"
+        ]
+      },
+      {
+        "default": [
+          "/"
+        ],
+        "shifted": [
+          "\\"
+        ]
+      },
+      {
+        "default": [
+          ":"
+        ],
+        "shifted": [
+          "|"
+        ]
+      },
+      {
+        "default": [
+          ";"
+        ],
+        "shifted": [
+          "~"
+        ]
+      },
+      {
+        "default": [
+          "("
+        ],
+        "shifted": [
+          "<"
+        ]
+      },
+      {
+        "default": [
+          ")"
+        ],
+        "shifted": [
+          ">"
+        ]
+      },
+      {
+        "default": [
+          "$",
+          "€"
+        ],
+        "shifted": [
+          "€"
+        ]
+      },
+      {
+        "default": [
+          "&"
+        ],
+        "shifted": [
+          "£"
+        ]
+      },
+      {
+        "default": [
+          "@"
+        ],
+        "shifted": [
+          "¥"
+        ]
+      },
+      {
+        "default": [
+          "\"",
+          "„",
+          "“",
+          "«",
+          "»"
+        ],
+        "shifted": [
+          "•"
+        ]
+      }
+    ],
+    [
+      {
+        "special": "shift"
+      },
+      {
+        "default": [
+          ""
+        ],
+        "shifted": [
+          ""
+        ]
+      },
+      {
+        "default": [
+          ""
+        ],
+        "shifted": [
+          ""
+        ]
+      },
+      {
+        "default": [
+          "?"
+        ],
+        "shifted": [
+          "¿"
+        ]
+      },
+      {
+        "default": [
+          "!"
+        ],
+        "shifted": [
+          "¡"
+        ]
+      },
+      {
+        "default": [
+          "'"
+        ],
+        "shifted": [
+          "'"
+        ]
+      },
+      {
+        "default": [
+          ""
+        ],
+        "shifted": [
+          ""
+        ]
+      },
+      {
+        "default": [
+          ""
+        ],
+        "shifted": [
+          ""
+        ]
+      },
+      {
+        "special": "backspace"
+      }
+    ]
+  ]
+}

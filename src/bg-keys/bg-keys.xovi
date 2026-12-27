@@ -1,0 +1,3 @@
+version 0.1.4
+import _ZN16QCoreApplication4execEv
+override _ZN16QCoreApplication4execEv
